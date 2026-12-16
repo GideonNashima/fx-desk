@@ -1,33 +1,33 @@
 {
-  "generated": "2026-12-15T00:57:33Z",
+  "generated": "2026-12-16T02:01:35Z",
   "market": {
-    "asof": "2026-12-14",
-    "fetched": "2026-12-15T00:57:33Z",
+    "asof": "2026-12-15",
+    "fetched": "2026-12-16T02:01:35Z",
     "pairs": {
-      "EUR/USD": 1.0754,
-      "GBP/USD": 1.28732,
-      "AUD/USD": 0.64851,
-      "NZD/USD": 0.53654,
-      "USD/JPY": 161.87,
-      "USD/CAD": 1.442,
-      "USD/CHF": 0.86535
+      "EUR/USD": 1.0733,
+      "GBP/USD": 1.28254,
+      "AUD/USD": 0.64421,
+      "NZD/USD": 0.53522,
+      "USD/JPY": 162.04,
+      "USD/CAD": 1.4432,
+      "USD/CHF": 0.86844
     },
     "rates": {
       "USD": 4.14,
       "EUR": 2.5,
-      "GBP": 3.7333,
-      "JPY": 1.227,
-      "AUD": 4.6,
-      "CAD": 2.2675111111,
-      "CHF": -0.33,
+      "GBP": 3.9487,
+      "JPY": 1.228,
+      "AUD": 4.83,
+      "CAD": 2.52,
+      "CHF": -0.24,
       "NZD": 4.33
     },
     "fred": {
-      "US10Y": 4.88,
-      "US2Y": 4.74,
+      "US10Y": 4.86,
+      "US2Y": 4.72,
       "brent": 101.36,
       "wti": 84.21,
-      "vix": 23.25
+      "vix": 24.61
     }
   },
   "banks": {
@@ -35,49 +35,49 @@
       "bank": "Federal Reserve",
       "rate": "4.14%",
       "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     },
     "EUR": {
       "bank": "European Central Bank",
       "rate": "2.50%",
       "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     },
     "GBP": {
       "bank": "Bank of England",
-      "rate": "3.73%",
-      "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "rate": "3.95%",
+      "stance": "hike",
+      "lastChecked": "2026-12-16"
     },
     "JPY": {
       "bank": "Bank of Japan",
       "rate": "1.23%",
       "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     },
     "AUD": {
       "bank": "Reserve Bank of Australia",
-      "rate": "4.60%",
-      "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "rate": "4.83%",
+      "stance": "hike",
+      "lastChecked": "2026-12-16"
     },
     "CAD": {
       "bank": "Bank of Canada",
-      "rate": "2.27%",
-      "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "rate": "2.52%",
+      "stance": "hike",
+      "lastChecked": "2026-12-16"
     },
     "CHF": {
       "bank": "Swiss National Bank",
-      "rate": "-0.33%",
-      "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "rate": "-0.24%",
+      "stance": "hike",
+      "lastChecked": "2026-12-16"
     },
     "NZD": {
       "bank": "Reserve Bank of New Zealand",
       "rate": "4.33%",
       "stance": "hold",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     }
   },
   "change_log": [
@@ -128,6 +128,30 @@
       "ccy": "USD",
       "from": 3.89,
       "to": 4.14
+    },
+    {
+      "date": "2026-12-16",
+      "ccy": "GBP",
+      "from": 3.7333,
+      "to": 3.9487
+    },
+    {
+      "date": "2026-12-16",
+      "ccy": "AUD",
+      "from": 4.6,
+      "to": 4.83
+    },
+    {
+      "date": "2026-12-16",
+      "ccy": "CAD",
+      "from": 2.2675111111,
+      "to": 2.52
+    },
+    {
+      "date": "2026-12-16",
+      "ccy": "CHF",
+      "from": -0.33,
+      "to": -0.24
     }
   ],
   "macro": {
@@ -143,31 +167,31 @@
       "rank": 1
     },
     {
-      "ccy": "NZD",
+      "ccy": "GBP",
       "rank": 2
     },
     {
-      "ccy": "USD",
+      "ccy": "CAD",
       "rank": 3
     },
     {
-      "ccy": "GBP",
+      "ccy": "CHF",
       "rank": 4
     },
     {
-      "ccy": "EUR",
+      "ccy": "NZD",
       "rank": 5
     },
     {
-      "ccy": "CAD",
+      "ccy": "USD",
       "rank": 6
     },
     {
-      "ccy": "JPY",
+      "ccy": "EUR",
       "rank": 7
     },
     {
-      "ccy": "CHF",
+      "ccy": "JPY",
       "rank": 8
     }
   ],
