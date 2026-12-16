@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-16T02:01:35Z",
+  "generated": "2026-12-16T16:51:36Z",
   "market": {
-    "asof": "2026-12-15",
-    "fetched": "2026-12-16T02:01:35Z",
+    "asof": "2026-12-16",
+    "fetched": "2026-12-16T16:51:36Z",
     "pairs": {
-      "EUR/USD": 1.0733,
-      "GBP/USD": 1.28254,
-      "AUD/USD": 0.64421,
-      "NZD/USD": 0.53522,
-      "USD/JPY": 162.04,
-      "USD/CAD": 1.4432,
-      "USD/CHF": 0.86844
+      "EUR/USD": 1.0704,
+      "GBP/USD": 1.27603,
+      "AUD/USD": 0.64008,
+      "NZD/USD": 0.53365,
+      "USD/JPY": 162.01,
+      "USD/CAD": 1.4444,
+      "USD/CHF": 0.87126
     },
     "rates": {
       "USD": 4.14,
@@ -27,7 +27,7 @@
       "US2Y": 4.72,
       "brent": 101.36,
       "wti": 84.21,
-      "vix": 24.61
+      "vix": 25.4
     }
   },
   "banks": {
@@ -46,7 +46,7 @@
     "GBP": {
       "bank": "Bank of England",
       "rate": "3.95%",
-      "stance": "hike",
+      "stance": "hold",
       "lastChecked": "2026-12-16"
     },
     "JPY": {
@@ -58,19 +58,19 @@
     "AUD": {
       "bank": "Reserve Bank of Australia",
       "rate": "4.83%",
-      "stance": "hike",
+      "stance": "hold",
       "lastChecked": "2026-12-16"
     },
     "CAD": {
       "bank": "Bank of Canada",
       "rate": "2.52%",
-      "stance": "hike",
+      "stance": "hold",
       "lastChecked": "2026-12-16"
     },
     "CHF": {
       "bank": "Swiss National Bank",
       "rate": "-0.24%",
-      "stance": "hike",
+      "stance": "hold",
       "lastChecked": "2026-12-16"
     },
     "NZD": {
@@ -167,31 +167,31 @@
       "rank": 1
     },
     {
-      "ccy": "GBP",
+      "ccy": "NZD",
       "rank": 2
     },
     {
-      "ccy": "CAD",
+      "ccy": "USD",
       "rank": 3
     },
     {
-      "ccy": "CHF",
+      "ccy": "GBP",
       "rank": 4
     },
     {
-      "ccy": "NZD",
+      "ccy": "CAD",
       "rank": 5
     },
     {
-      "ccy": "USD",
+      "ccy": "EUR",
       "rank": 6
     },
     {
-      "ccy": "EUR",
+      "ccy": "JPY",
       "rank": 7
     },
     {
-      "ccy": "JPY",
+      "ccy": "CHF",
       "rank": 8
     }
   ],
