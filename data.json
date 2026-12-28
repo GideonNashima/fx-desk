@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-27T12:50:58Z",
+  "generated": "2026-12-28T15:52:42Z",
   "market": {
-    "asof": "2026-12-24",
-    "fetched": "2026-12-27T12:50:58Z",
+    "asof": "2026-12-28",
+    "fetched": "2026-12-28T15:52:42Z",
     "pairs": {
-      "EUR/USD": 1.0695,
-      "GBP/USD": 1.2775,
-      "AUD/USD": 0.65168,
-      "NZD/USD": 0.53865,
-      "USD/JPY": 161.95,
-      "USD/CAD": 1.4364,
-      "USD/CHF": 0.8648
+      "EUR/USD": 1.0677,
+      "GBP/USD": 1.2781,
+      "AUD/USD": 0.65007,
+      "NZD/USD": 0.53781,
+      "USD/JPY": 162.57,
+      "USD/CAD": 1.435,
+      "USD/CHF": 0.86513
     },
     "rates": {
       "USD": 4.14,
@@ -27,7 +27,7 @@
       "US2Y": 4.85,
       "brent": 93.05,
       "wti": 86.64,
-      "vix": 15.68
+      "vix": 14.82
     }
   },
   "banks": {
@@ -35,49 +35,49 @@
       "bank": "Federal Reserve",
       "rate": "4.14%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "EUR": {
       "bank": "European Central Bank",
       "rate": "2.75%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "GBP": {
       "bank": "Bank of England",
       "rate": "3.95%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "JPY": {
       "bank": "Bank of Japan",
       "rate": "1.23%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "AUD": {
       "bank": "Reserve Bank of Australia",
       "rate": "4.83%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "CAD": {
       "bank": "Bank of Canada",
       "rate": "2.52%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "CHF": {
       "bank": "Swiss National Bank",
       "rate": "-0.24%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     },
     "NZD": {
       "bank": "Reserve Bank of New Zealand",
       "rate": "4.33%",
       "stance": "hold",
-      "lastChecked": "2026-12-27"
+      "lastChecked": "2026-12-28"
     }
   },
   "change_log": [
