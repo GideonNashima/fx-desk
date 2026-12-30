@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-29T14:43:25Z",
+  "generated": "2026-12-30T13:51:16Z",
   "market": {
-    "asof": "2026-12-28",
-    "fetched": "2026-12-29T14:43:25Z",
+    "asof": "2026-12-29",
+    "fetched": "2026-12-30T13:51:16Z",
     "pairs": {
-      "EUR/USD": 1.0677,
-      "GBP/USD": 1.2781,
-      "AUD/USD": 0.65007,
-      "NZD/USD": 0.53781,
-      "USD/JPY": 162.57,
-      "USD/CAD": 1.435,
-      "USD/CHF": 0.86513
+      "EUR/USD": 1.0662,
+      "GBP/USD": 1.27818,
+      "AUD/USD": 0.6507,
+      "NZD/USD": 0.53665,
+      "USD/JPY": 162.79,
+      "USD/CAD": 1.4384,
+      "USD/CHF": 0.86682
     },
     "rates": {
       "USD": 4.14,
@@ -35,49 +35,49 @@
       "bank": "Federal Reserve",
       "rate": "4.14%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "EUR": {
       "bank": "European Central Bank",
       "rate": "2.75%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "GBP": {
       "bank": "Bank of England",
       "rate": "3.95%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "JPY": {
       "bank": "Bank of Japan",
       "rate": "1.23%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "AUD": {
       "bank": "Reserve Bank of Australia",
       "rate": "4.83%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "CAD": {
       "bank": "Bank of Canada",
       "rate": "2.52%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "CHF": {
       "bank": "Swiss National Bank",
       "rate": "-0.24%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     },
     "NZD": {
       "bank": "Reserve Bank of New Zealand",
       "rate": "4.33%",
       "stance": "hold",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2026-12-30"
     }
   },
   "change_log": [
