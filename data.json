@@ -1,16 +1,16 @@
 {
-  "generated": "2027-01-01T14:42:08Z",
+  "generated": "2027-01-02T13:15:00Z",
   "market": {
-    "asof": "2026-12-30",
-    "fetched": "2027-01-01T14:42:08Z",
+    "asof": "2026-12-31",
+    "fetched": "2027-01-02T13:15:00Z",
     "pairs": {
-      "EUR/USD": 1.0597,
-      "GBP/USD": 1.26989,
-      "AUD/USD": 0.64733,
-      "NZD/USD": 0.53496,
-      "USD/JPY": 162.53,
-      "USD/CAD": 1.4441,
-      "USD/CHF": 0.86911
+      "EUR/USD": 1.0585,
+      "GBP/USD": 1.27071,
+      "AUD/USD": 0.64821,
+      "NZD/USD": 0.53396,
+      "USD/JPY": 162.6,
+      "USD/CAD": 1.4434,
+      "USD/CHF": 0.87
     },
     "rates": {
       "USD": 4.14,
@@ -35,49 +35,49 @@
       "bank": "Federal Reserve",
       "rate": "4.14%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "EUR": {
       "bank": "European Central Bank",
       "rate": "2.75%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "GBP": {
       "bank": "Bank of England",
       "rate": "3.95%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "JPY": {
       "bank": "Bank of Japan",
       "rate": "1.23%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "AUD": {
       "bank": "Reserve Bank of Australia",
       "rate": "4.83%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "CAD": {
       "bank": "Bank of Canada",
       "rate": "2.52%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "CHF": {
       "bank": "Swiss National Bank",
       "rate": "-0.24%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "NZD": {
       "bank": "Reserve Bank of New Zealand",
       "rate": "4.33%",
       "stance": "hold",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     }
   },
   "change_log": [
